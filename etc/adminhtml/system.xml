@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="kramkit_luma_csp" translate="label" sortOrder="895" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>KramKit Luma CSP</label>
+            <tab>general</tab>
+            <resource>KramKit_LumaCsp::settings</resource>
+            <group id="catalog" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Catalog accessibility</label>
+                <field id="visible_focus" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Highlight keyboard focus on supported listings</label>
+                    <comment>Add a high-contrast focus outline to interactive elements on Luma listings handled by this module. Refresh the full page cache after changing this setting.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

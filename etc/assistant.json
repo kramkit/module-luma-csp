@@ -1,0 +1,13 @@
+{
+  "acl": "KramKit_LumaCsp::settings",
+  "cache_types": ["full_page"],
+  "fields": {
+    "visible_focus": {
+      "path": "kramkit_luma_csp/catalog/visible_focus",
+      "title": "Highlight keyboard focus on supported listings",
+      "scopes": ["default", "websites", "stores"],
+      "value": true,
+      "reason": "Make the active control easier to see while navigating supported Luma catalog listings by keyboard."
+    }
+  }
+}
