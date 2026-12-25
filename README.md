@@ -4,7 +4,15 @@ Free MIT-licensed companion for [KramKit Improved Layered Navigation](https://kr
 
 ## Installation
 
-Unpack this archive into `app/code/KramKit/LumaCsp` at the Magento root. Make sure the directory directly contains `registration.php`. Run the following commands from that root in a test environment. Adjust deployment languages for the store.
+Version `1.0.0-rc.1` is the first numbered release candidate. Try it on a staging copy with the intended storefront script policy. See the [changelog](CHANGELOG.md) for coverage.
+
+Install the exact package from the Magento root.
+
+```sh
+composer require kramkit/module-luma-csp:1.0.0-rc.1
+```
+
+For a manual installation, unpack the source into `app/code/KramKit/LumaCsp` so that the directory directly contains `registration.php`. Use one installation method. Run the following commands from the Magento root and adjust deployment languages for the store.
 
 ```sh
 php bin/magento module:enable KramKit_LumaCsp
